@@ -1,0 +1,34 @@
+### DEPENDENCIAS Y ENTORNOS ###
+# Entorno virtual de Python
+venv/
+.venv/
+env/
+.env/
+
+# Dependencias de Node
+node_modules/
+
+### ARCHIVOS DE PYTHON ###
+# Caché de Pyhton (compilaciones y metadata)
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+### ARCHIVOS DE LOGS Y DATOS LOCALES ###
+*.log
+*.sqlite
+/data/
+
+### ARCHIVOS DE FASTAPI/UVICORN ###
+.uvicorn.pid
+
+### ARCHIVOS DE REACT/VITE ###
+# Carpeta de build/producción (la que genera Vite/Vercel)
+/frontend/dist/
+/frontend/build/
+/frontend/.vite/
+
+# Archivos de caché del sistema operativo/editor
+.DS_Store
+Thumbs.db
